@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="NOVEX Digital Solutions builds modern mobile apps, websites and custom software. New Ideas. Exceptional Technology.">
+<title>NOVEX | Digital Solutions</title>
+
+<style>
+:root {
+  --bg: #101827;
+  --gold: #D5B36B;
+  --white: #F5F7FA;
+  --muted: #AAB4C4;
+  --card: #19263A;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--white);
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+header {
+  padding: 22px 0;
+  border-bottom: 1px solid #26364B;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at center, #26364B 0%, #101827 70%);
+  padding: 90px 0;
+}
+
+.tag {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: clamp(42px, 8vw, 76px);
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+h1 span { color: var(--gold); }
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 25px;
+  background: var(--gold);
+  color: #101827;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  margin: 5px;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+section { padding: 85px 0; }
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.section-title p { color: var(--muted); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #304057;
+  border-radius: 10px;
+  padding: 27px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.card .symbol {
+  font-size: 30px;
+  color: var(--gold);
+}
+
+.card h3 { margin: 12px 0; }
+
+.card p { color: var(--muted); font-size: 14px; }
+
+.about {
+  background: #162237;
+  text-align: center;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+  color: var(--muted);
+}
+
+.project {
+  border-left: 3px solid var(--gold);
+}
+
+.project small {
+  color: var(--gold);
+  letter-spacing: 1px;
+}
+
+.contact {
+  text-align: center;
+  background: #19263A;
+}
+
+.contact p {
+  color: var(--muted);
+  margin: 15px 0 25px;
+}
+
+footer {
+  padding: 35px 0;
+  text-align: center;
+  border-top: 1px solid #304057;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+footer strong { color: var(--gold); }
+
+@media(max-width: 650px) {
+  nav {
+    flex-direction: column;
+  }
+  nav a {
+    margin: 0 7px;
+    font-size: 12px;
+  }
+  .hero { min-height: 500px; }
+  section { padding: 65px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">NOVEX.</div>
+      <div>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#work">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="tag">NOVEX DIGITAL SOLUTIONS</div>
+    <h1>Building the <span>Digital</span> Future.</h1>
+    <p>
+      We transform ideas into powerful digital experiences.
+      From mobile applications to modern websites and
+      custom software, we build solutions that move
+      businesses forward.
+    </p>
+    <a class="btn" href="#contact">Start a Project</a>
+    <a class="btn btn-outline" href="#work">Explore Our Work</a>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-title">
+      <div class="tag">WHAT WE DO</div>
+      <h2>Our Services</h2>
+      <p>Technology solutions designed for growth.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="symbol">01</div>
+        <h3>Mobile App Development</h3>
+        <p>Modern Android applications designed to deliver excellent user experiences.</p>
+      </div>
+
+      <div class="card">
+        <div class="symbol">02</div>
+        <h3>Website Development</h3>
+        <p>Responsive and professional websites for businesses and brands.</p>
+      </div>
+
+      <div class="card">
+        <div class="symbol">03</div>
+        <h3>Web Applications</h3>
+        <p>Powerful web-based platforms built around business needs.</p>
+      </div>
+
+      <div class="card">
+        <div class="symbol">04</div>
+        <h3>UI/UX Design</h3>
+        <p>Beautiful, intuitive and user-focused digital interfaces.</p>
+      </div>
+
+      <div class="card">
+        <div class="symbol">05</div>
+        <h3>Custom Software</h3>
+        <p>Software solutions that simplify operations and improve productivity.</p>
+      </div>
+
+      <div class="card">
+        <div class="symbol">06</div>
+        <h3>AI & Automation</h3>
+        <p>Intelligent digital solutions to help businesses work smarter.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="container">
+    <div class="section-title">
+      <div class="tag">OUR WORK</div>
+      <h2>Selected Projects</h2>
+      <p>Ideas transformed into digital experiences.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card project">
+        <small>PROPERTY TECHNOLOGY</small>
+        <h3>Kiralink</h3>
+        <p>A property rental platform concept connecting customers with rental opportunities.</p>
+      </div>
+
+      <div class="card project">
+        <small>BOOKING TECHNOLOGY</small>
+        <h3>Salon Booking</h3>
+        <p>A salon appointment management solution for modern beauty businesses.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="tag">WHO WE ARE</div>
+    <div class="section-title">
+      <h2>About NOVEX</h2>
+    </div>
+    <p>
+      NOVEX Digital Solutions is a technology brand focused
+      on creating innovative digital products and services.
+      We believe every great idea deserves the right
+      technology to become reality.
+      <br><br>
+      Our philosophy is simple:
+      <strong>New Ideas. Exceptional Technology.</strong>
+    </p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="tag">LET'S WORK TOGETHER</div>
+    <h2>Have a Project in Mind?</h2>
+    <p>Let's turn your next big idea into reality.</p>
+    <a class="btn" href="mailto:">Contact NOVEX</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="logo">NOVEX.</div>
+    <p>Building the Digital Future.</p>
+    <p>© <span id="year"></span> NOVEX Digital Solutions. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
