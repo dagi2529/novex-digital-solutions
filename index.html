@@ -76,11 +76,20 @@ footer{border-top:1px solid var(--line);padding:24px 5%;color:var(--muted);font-
 @media(max-width:800px){
 :root{--nav:260px}.sidebar{transform:translateX(-100%);transition:.25s}.sidebar.open{transform:translateX(0)}
 .overlay.show{display:block;position:fixed;inset:0;background:#0009;z-index:15}
-.main{margin-left:0}.menu-btn{display:block}.topbar{padding:0 5%}
+.main{margin-left:0}
+.topbar{height:64px;min-height:64px;padding:0 16px;gap:10px;justify-content:space-between;overflow:hidden}
+.menu-btn{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:auto;min-width:0;padding:8px 11px;border-radius:8px;font-size:13px;line-height:1.2;white-space:nowrap}
+.topbar>small{display:none}
+.topbar>a{flex:0 0 auto;white-space:nowrap;font-size:10px;letter-spacing:1px}
 .hero{grid-template-columns:1fr;padding:55px 0 35px;text-align:center}.lead{margin:auto}.actions{justify-content:center}.hero-art{min-height:330px}.orbit{width:300px}.core{width:145px;height:145px}.core img{width:110px;height:110px}
 .visual-grid{grid-template-columns:repeat(2,1fr)}
 }
-@media(max-width:430px){.visual-grid{grid-template-columns:1fr 1fr}.visual{padding:15px;min-height:150px}.float{font-size:10px;padding:8px}.f1{left:-5px}.f2{right:-5px}}
+@media(max-width:430px){
+.topbar{padding:0 12px}
+.menu-btn{padding:7px 10px;font-size:12px}
+.topbar>a{font-size:9px;letter-spacing:.8px}
+.visual-grid{grid-template-columns:1fr 1fr}.visual{padding:15px;min-height:150px}.float{font-size:10px;padding:8px}.f1{left:-5px}.f2{right:-5px}
+}
 </style>
 </head>
 <body>
@@ -102,7 +111,7 @@ footer{border-top:1px solid var(--line);padding:24px 5%;color:var(--muted);font-
  <div class="side-bottom"><b>Building the Digital Future.</b>New Ideas. Exceptional Technology.<br><br>© 2026 NOVEX Digital Solutions</div>
 </aside>
 <div class="main">
- <header class="topbar"><button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰ Menu</button><small>INNOVATION · DESIGN · TECHNOLOGY</small><a href="#contact" class="tag" onclick="showPage('contact')">LET'S TALK ↗</a></header>
+ <header class="topbar"><button class="menu-btn" onclick="toggleMenu()" aria-label="Open navigation menu">☰ <span>Menu</span></button><small>INNOVATION · DESIGN · TECHNOLOGY</small><a href="#contact" class="tag" onclick="showPage('contact')">LET'S TALK ↗</a></header>
  <main>
   <section class="page active" id="home">
    <div class="wrap hero">
