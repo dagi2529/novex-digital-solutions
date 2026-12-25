@@ -5,207 +5,410 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101827">
-<meta name="description" content="NOVEX Digital Solutions builds modern mobile apps, websites and custom software. New Ideas. Exceptional Technology.">
-<title>NOVEX | Digital Solutions</title>
+
+<meta name="description" content="NOVEX Digital Solutions creates mobile apps, websites, web applications, UI/UX designs and custom software. Building the Digital Future.">
+
+<meta name="keywords" content="NOVEX, Digital Solutions, Android App Development, Website Development, Web Applications, UI UX Design, Custom Software">
+
+<meta name="author" content="Kedamawi Yohanes (Dagi)">
+<meta property="og:title" content="NOVEX Digital Solutions">
+<meta property="og:description" content="Building the Digital Future. We transform ideas into powerful digital experiences.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dagi2529.github.io/novex-digital-solutions/">
+
+<title>NOVEX Digital Solutions | Building the Digital Future</title>
 
 <style>
 :root {
-  --bg: #101827;
-  --gold: #D5B36B;
-  --white: #F5F7FA;
-  --muted: #AAB4C4;
-  --card: #19263A;
+    --bg: #101827;
+    --gold: #D5B36B;
+    --white: #F5F7FA;
+    --muted: #AAB4C4;
+    --card: #19263A;
+    --border: #304057;
+    --dark: #0B1220;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
 
 body {
-  font-family: Arial, sans-serif;
-  background: var(--bg);
-  color: var(--white);
-  line-height: 1.7;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    transition: .3s;
 }
 
 .container {
-  width: 90%;
-  max-width: 1150px;
-  margin: auto;
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
 }
 
 header {
-  padding: 22px 0;
-  border-bottom: 1px solid #26364B;
+    background: rgba(16,24,39,.97);
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
 }
 
 .logo {
-  color: var(--gold);
-  font-size: 27px;
-  font-weight: 900;
-  letter-spacing: 3px;
+    color: var(--gold);
+    font-size: 29px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-decoration: none;
 }
 
-nav a {
-  color: var(--white);
-  text-decoration: none;
-  margin-left: 18px;
-  font-size: 14px;
+nav .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
 }
 
-nav a:hover { color: var(--gold); }
+nav a:not(.logo) {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
 
 .hero {
-  min-height: 570px;
-  display: flex;
-  align-items: center;
-  text-align: center;
-  background:
-    radial-gradient(ellipse at center, #26364B 0%, #101827 70%);
-  padding: 90px 0;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, #26364B 0%, #101827 70%);
+    padding: 100px 0;
 }
 
 .tag {
-  color: var(--gold);
-  letter-spacing: 4px;
-  font-size: 12px;
-  font-weight: bold;
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
 }
 
 h1 {
-  font-size: clamp(42px, 8vw, 76px);
-  line-height: 1.15;
-  margin: 22px 0;
+    font-size: clamp(42px, 8vw, 76px);
+    line-height: 1.15;
+    margin: 23px 0;
 }
 
-h1 span { color: var(--gold); }
+h1 span {
+    color: var(--gold);
+}
 
 .hero p {
-  max-width: 650px;
-  margin: 0 auto 30px;
-  color: var(--muted);
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: var(--muted);
 }
 
 .btn {
-  display: inline-block;
-  padding: 13px 25px;
-  background: var(--gold);
-  color: #101827;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 5px;
-  margin: 5px;
+    display: inline-block;
+    padding: 13px 25px;
+    background: var(--gold);
+    color: #101827;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 6px;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: .9;
 }
 
 .btn-outline {
-  background: transparent;
-  color: var(--gold);
-  border: 1px solid var(--gold);
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
 }
 
-section { padding: 85px 0; }
+section {
+    padding: 85px 0;
+}
 
 .section-title {
-  text-align: center;
-  margin-bottom: 45px;
+    text-align: center;
+    margin-bottom: 45px;
 }
 
 .section-title h2 {
-  font-size: 34px;
-  margin-bottom: 10px;
+    font-size: 35px;
+    margin: 10px 0;
 }
 
-.section-title p { color: var(--muted); }
+.section-title p {
+    color: var(--muted);
+}
 
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 22px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
 }
 
 .card {
-  background: var(--card);
-  border: 1px solid #304057;
-  border-radius: 10px;
-  padding: 27px;
-  transition: .3s;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 27px;
+    transition: .3s;
 }
 
 .card:hover {
-  transform: translateY(-5px);
-  border-color: var(--gold);
+    transform: translateY(-5px);
+    border-color: var(--gold);
 }
 
-.card .symbol {
-  font-size: 30px;
-  color: var(--gold);
+.symbol {
+    font-size: 27px;
+    color: var(--gold);
+    font-weight: bold;
 }
 
-.card h3 { margin: 12px 0; }
+.card h3 {
+    margin: 12px 0;
+}
 
-.card p { color: var(--muted); font-size: 14px; }
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
 
 .about {
-  background: #162237;
-  text-align: center;
+    background: #162237;
 }
 
-.about p {
-  max-width: 750px;
-  margin: auto;
-  color: var(--muted);
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.founder {
+    margin: 30px auto 0;
+    padding: 25px;
+    max-width: 500px;
+    background: var(--card);
+    border: 1px solid var(--gold);
+    border-radius: 10px;
+}
+
+.founder h3 {
+    color: var(--gold);
+    margin-bottom: 5px;
+}
+
+.founder p {
+    margin: 0;
 }
 
 .project {
-  border-left: 3px solid var(--gold);
+    border-left: 3px solid var(--gold);
 }
 
 .project small {
-  color: var(--gold);
-  letter-spacing: 1px;
+    color: var(--gold);
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.status {
+    display: inline-block;
+    color: #A7E8BB;
+    font-size: 12px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.why {
+    background: #162237;
+}
+
+.process-number {
+    font-size: 34px;
+    color: var(--gold);
+    font-weight: bold;
 }
 
 .contact {
-  text-align: center;
-  background: #19263A;
+    text-align: center;
+    background: #19263A;
 }
 
 .contact p {
-  color: var(--muted);
-  margin: 15px 0 25px;
+    color: var(--muted);
+    margin: 15px 0 25px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.contact-item {
+    background: var(--bg);
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.contact-item h3 {
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+.contact-item a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: var(--gold);
+}
+
+.faq-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 13px;
+}
+
+.faq-item h3 {
+    color: var(--gold);
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.faq-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.insight {
+    border-top: 3px solid var(--gold);
+}
+
+.legal {
+    background: var(--dark);
+}
+
+.legal-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.legal-content h3 {
+    color: var(--gold);
+    margin: 20px 0 8px;
+}
+
+.legal-content p {
+    color: var(--muted);
+    font-size: 14px;
 }
 
 footer {
-  padding: 35px 0;
-  text-align: center;
-  border-top: 1px solid #304057;
-  color: var(--muted);
-  font-size: 13px;
+    padding: 40px 0;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
 }
 
-footer strong { color: var(--gold); }
+footer .logo {
+    margin-bottom: 10px;
+    display: inline-block;
+}
 
-@media(max-width: 650px) {
-  nav {
-    flex-direction: column;
-  }
-  nav a {
-    margin: 0 7px;
-    font-size: 12px;
-  }
-  .hero { min-height: 500px; }
-  section { padding: 65px 0; }
+footer a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.footer-links {
+    margin: 18px 0;
+}
+
+.footer-links a {
+    margin: 0 8px;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav .links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a:not(.logo) {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 75px 0;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+
+    .section-title h2 {
+        font-size: 29px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
 }
 </style>
 </head>
@@ -213,147 +416,539 @@ footer strong { color: var(--gold); }
 <body>
 
 <header>
-  <div class="container">
-    <nav>
-      <div class="logo">NOVEX.</div>
-      <div>
-        <a href="#home">Home</a>
-        <a href="#services">Services</a>
-        <a href="#work">Portfolio</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </div>
+<div class="container">
+<nav>
+<a href="#home" class="logo">NOVEX.</a>
+
+<div class="links">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#work">Portfolio</a>
+<a href="#about">About</a>
+<a href="#insights">Insights</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</div>
 </header>
 
 <main>
+
+<!-- HERO -->
+
 <section class="hero" id="home">
-  <div class="container">
-    <div class="tag">NOVEX DIGITAL SOLUTIONS</div>
-    <h1>Building the <span>Digital</span> Future.</h1>
-    <p>
-      We transform ideas into powerful digital experiences.
-      From mobile applications to modern websites and
-      custom software, we build solutions that move
-      businesses forward.
-    </p>
-    <a class="btn" href="#contact">Start a Project</a>
-    <a class="btn btn-outline" href="#work">Explore Our Work</a>
-  </div>
+<div class="container">
+
+<div class="tag">NOVEX DIGITAL SOLUTIONS</div>
+
+<h1>Building the <span>Digital</span> Future.</h1>
+
+<p>
+We transform ideas into powerful digital experiences.
+From mobile applications and professional websites
+to custom software and intelligent solutions,
+we help businesses move forward through technology.
+</p>
+
+<a class="btn" href="#contact">Start a Project</a>
+<a class="btn btn-outline" href="#work">Explore Our Work</a>
+
+</div>
 </section>
+
+<!-- SERVICES -->
 
 <section id="services">
-  <div class="container">
-    <div class="section-title">
-      <div class="tag">WHAT WE DO</div>
-      <h2>Our Services</h2>
-      <p>Technology solutions designed for growth.</p>
-    </div>
+<div class="container">
 
-    <div class="grid">
-      <div class="card">
-        <div class="symbol">01</div>
-        <h3>Mobile App Development</h3>
-        <p>Modern Android applications designed to deliver excellent user experiences.</p>
-      </div>
+<div class="section-title">
+<div class="tag">WHAT WE DO</div>
+<h2>Our Services</h2>
+<p>Innovative technology solutions designed for growth.</p>
+</div>
 
-      <div class="card">
-        <div class="symbol">02</div>
-        <h3>Website Development</h3>
-        <p>Responsive and professional websites for businesses and brands.</p>
-      </div>
+<div class="grid">
 
-      <div class="card">
-        <div class="symbol">03</div>
-        <h3>Web Applications</h3>
-        <p>Powerful web-based platforms built around business needs.</p>
-      </div>
+<div class="card">
+<div class="symbol">01</div>
+<h3>Mobile App Development</h3>
+<p>Modern Android applications designed to deliver excellent user experiences and solve real-world problems.</p>
+</div>
 
-      <div class="card">
-        <div class="symbol">04</div>
-        <h3>UI/UX Design</h3>
-        <p>Beautiful, intuitive and user-focused digital interfaces.</p>
-      </div>
+<div class="card">
+<div class="symbol">02</div>
+<h3>Website Development</h3>
+<p>Responsive, professional and modern websites for businesses, organizations and personal brands.</p>
+</div>
 
-      <div class="card">
-        <div class="symbol">05</div>
-        <h3>Custom Software</h3>
-        <p>Software solutions that simplify operations and improve productivity.</p>
-      </div>
+<div class="card">
+<div class="symbol">03</div>
+<h3>Web Applications</h3>
+<p>Powerful web-based platforms built around business needs and customer experiences.</p>
+</div>
 
-      <div class="card">
-        <div class="symbol">06</div>
-        <h3>AI & Automation</h3>
-        <p>Intelligent digital solutions to help businesses work smarter.</p>
-      </div>
-    </div>
-  </div>
+<div class="card">
+<div class="symbol">04</div>
+<h3>UI/UX Design</h3>
+<p>Beautiful, intuitive and user-focused digital interfaces that make technology easier to use.</p>
+</div>
+
+<div class="card">
+<div class="symbol">05</div>
+<h3>Custom Software</h3>
+<p>Tailored software solutions that simplify operations and improve productivity.</p>
+</div>
+
+<div class="card">
+<div class="symbol">06</div>
+<h3>AI & Automation</h3>
+<p>Intelligent digital solutions and automation designed to help businesses work smarter.</p>
+</div>
+
+<div class="card">
+<div class="symbol">07</div>
+<h3>Database & Cloud Solutions</h3>
+<p>Reliable data management, cloud integration and backend solutions for digital products.</p>
+</div>
+
+<div class="card">
+<div class="symbol">08</div>
+<h3>Digital Consulting</h3>
+<p>Technology guidance to help turn business ideas into practical digital products.</p>
+</div>
+
+</div>
+</div>
 </section>
+
+<!-- PORTFOLIO -->
 
 <section id="work">
-  <div class="container">
-    <div class="section-title">
-      <div class="tag">OUR WORK</div>
-      <h2>Selected Projects</h2>
-      <p>Ideas transformed into digital experiences.</p>
-    </div>
+<div class="container">
 
-    <div class="grid">
-      <div class="card project">
-        <small>PROPERTY TECHNOLOGY</small>
-        <h3>Kiralink</h3>
-        <p>A property rental platform concept connecting customers with rental opportunities.</p>
-      </div>
+<div class="section-title">
+<div class="tag">OUR WORK</div>
+<h2>Completed Projects</h2>
+<p>Digital products developed to solve real-world needs.</p>
+</div>
 
-      <div class="card project">
-        <small>BOOKING TECHNOLOGY</small>
-        <h3>Salon Booking</h3>
-        <p>A salon appointment management solution for modern beauty businesses.</p>
-      </div>
-    </div>
-  </div>
+<div class="grid">
+
+<div class="card project">
+<small>PROPERTY TECHNOLOGY</small>
+<h3>Kiralink</h3>
+<p>A property rental platform designed to connect customers with suitable rental opportunities and simplify property discovery.</p>
+<span class="status">✓ COMPLETED PROJECT</span>
+</div>
+
+<div class="card project">
+<small>BOOKING TECHNOLOGY</small>
+<h3>Salon Booking</h3>
+<p>A salon appointment management application designed to support modern beauty businesses and their customers.</p>
+<span class="status">✓ COMPLETED PROJECT</span>
+</div>
+
+<div class="card project">
+<small>PERSONAL FINANCE</small>
+<h3>Dagi Expense Tracker</h3>
+<p>A personal finance application for recording income and expenses and helping users understand their spending.</p>
+<span class="status">✓ COMPLETED PROJECT</span>
+</div>
+
+<div class="card project">
+<small>HEALTH & FITNESS</small>
+<h3>BMI Calculator</h3>
+<p>A body mass index calculator that helps users calculate and understand their BMI using height and weight.</p>
+<span class="status">✓ COMPLETED PROJECT</span>
+</div>
+
+</div>
+
+<p style="text-align:center;color:var(--muted);margin-top:30px;">
+More projects and digital solutions will be showcased here as our portfolio grows.
+</p>
+
+</div>
 </section>
+
+<!-- ABOUT -->
 
 <section class="about" id="about">
-  <div class="container">
-    <div class="tag">WHO WE ARE</div>
-    <div class="section-title">
-      <h2>About NOVEX</h2>
-    </div>
-    <p>
-      NOVEX Digital Solutions is a technology brand focused
-      on creating innovative digital products and services.
-      We believe every great idea deserves the right
-      technology to become reality.
-      <br><br>
-      Our philosophy is simple:
-      <strong>New Ideas. Exceptional Technology.</strong>
-    </p>
-  </div>
+<div class="container">
+
+<div class="about-content">
+
+<div class="tag">WHO WE ARE</div>
+
+<div class="section-title">
+<h2>About NOVEX</h2>
+</div>
+
+<p>
+NOVEX Digital Solutions is a technology brand focused on
+creating innovative digital products and services.
+We develop mobile applications, websites, web applications
+and custom software that help people and businesses
+turn ideas into reality.
+</p>
+
+<p>
+We believe technology should be useful, accessible
+and designed around real human needs.
+Our goal is to deliver quality digital experiences
+and build lasting relationships with our clients.
+</p>
+
+<p>
+Our philosophy is simple:
+<strong style="color:var(--gold);">
+New Ideas. Exceptional Technology.
+</strong>
+</p>
+
+<div class="founder">
+<h3>Kedamawi Yohanes (Dagi)</h3>
+<p>CEO & Founder of NOVEX Digital Solutions</p>
+</div>
+
+</div>
+</div>
 </section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why">
+<div class="container">
+
+<div class="section-title">
+<div class="tag">THE NOVEX ADVANTAGE</div>
+<h2>Why Choose Us?</h2>
+<p>Technology built with purpose, creativity and commitment.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="symbol">✦</div>
+<h3>Client-Focused</h3>
+<p>We focus on understanding project goals and creating solutions around client needs.</p>
+</div>
+
+<div class="card">
+<div class="symbol">✦</div>
+<h3>Modern Technology</h3>
+<p>We use modern development approaches to create useful digital experiences.</p>
+</div>
+
+<div class="card">
+<div class="symbol">✦</div>
+<h3>Creative Thinking</h3>
+<p>We approach challenges with creativity, problem-solving and attention to detail.</p>
+</div>
+
+<div class="card">
+<div class="symbol">✦</div>
+<h3>Growth Mindset</h3>
+<p>We believe in continuous improvement, learning and long-term partnerships.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+
+<section id="process">
+<div class="container">
+
+<div class="section-title">
+<div class="tag">HOW WE WORK</div>
+<h2>Our Process</h2>
+<p>A clear approach from idea to delivery.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="process-number">01</div>
+<h3>Discovery</h3>
+<p>We understand your idea, goals, requirements and project expectations.</p>
+</div>
+
+<div class="card">
+<div class="process-number">02</div>
+<h3>Planning & Design</h3>
+<p>We plan the solution and create a design that fits your needs.</p>
+</div>
+
+<div class="card">
+<div class="process-number">03</div>
+<h3>Development</h3>
+<p>We build and improve the digital product with attention to quality.</p>
+</div>
+
+<div class="card">
+<div class="process-number">04</div>
+<h3>Delivery</h3>
+<p>We prepare the project for delivery and discuss possible future improvements.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- INSIGHTS -->
+
+<section id="insights">
+<div class="container">
+
+<div class="section-title">
+<div class="tag">KNOWLEDGE & IDEAS</div>
+<h2>Insights</h2>
+<p>Ideas and perspectives on technology and digital growth.</p>
+</div>
+
+<div class="grid">
+
+<div class="card insight">
+<small class="tag">MOBILE TECHNOLOGY</small>
+<h3>Why Mobile Apps Matter for Businesses</h3>
+<p>Mobile applications can help businesses improve customer access, communication and digital services.</p>
+</div>
+
+<div class="card insight">
+<small class="tag">WEB DEVELOPMENT</small>
+<h3>The Importance of a Professional Website</h3>
+<p>A well-designed website helps businesses present their services and build trust with potential customers.</p>
+</div>
+
+<div class="card insight">
+<small class="tag">DIGITAL TRANSFORMATION</small>
+<h3>Turning Ideas into Digital Products</h3>
+<p>Good planning, thoughtful design and the right technology can turn an idea into a useful product.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+
+<section id="faq">
+<div class="container">
+
+<div class="section-title">
+<div class="tag">NEED TO KNOW</div>
+<h2>Frequently Asked Questions</h2>
+<p>Some answers to common questions about working with NOVEX.</p>
+</div>
+
+<div class="faq-item">
+<h3>What services does NOVEX provide?</h3>
+<p>We provide mobile app development, website development, web applications, UI/UX design, custom software and other digital solutions.</p>
+</div>
+
+<div class="faq-item">
+<h3>Can I request a custom project?</h3>
+<p>Yes. Contact us with your idea and project requirements so we can discuss a suitable solution.</p>
+</div>
+
+<div class="faq-item">
+<h3>How can I get a project quotation?</h3>
+<p>Send us your project details through WhatsApp or email. We will discuss your requirements and the next steps.</p>
+</div>
+
+<div class="faq-item">
+<h3>Does NOVEX work with international clients?</h3>
+<p>We welcome project inquiries from individuals and businesses in different locations.</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
 
 <section id="contact" class="contact">
-  <div class="container">
-    <div class="tag">LET'S WORK TOGETHER</div>
-    <h2>Have a Project in Mind?</h2>
-    <p>Let's turn your next big idea into reality.</p>
-    <a class="btn" href="mailto:">Contact NOVEX</a>
-  </div>
+<div class="container">
+
+<div class="tag">LET'S WORK TOGETHER</div>
+
+<h2 style="font-size:36px;margin-top:12px;">
+Have a Project in Mind?
+</h2>
+
+<p>
+Let's turn your next big idea into a powerful digital solution.
+Contact NOVEX and let's start a conversation.
+</p>
+
+<a class="btn"
+href="https://wa.me/251901075264?text=Hello%20NOVEX%2C%20I%20would%20like%20to%20discuss%20a%20project."
+target="_blank" rel="noopener">
+Chat on WhatsApp
+</a>
+
+<a class="btn btn-outline"
+href="mailto:Unitysmm123@gmail.com?subject=NOVEX%20Project%20Inquiry">
+Send an Email
+</a>
+
+<div class="contact-grid">
+
+<div class="contact-item">
+<h3>Email</h3>
+<a href="mailto:Unitysmm123@gmail.com">
+Unitysmm123@gmail.com
+</a>
+</div>
+
+<div class="contact-item">
+<h3>WhatsApp</h3>
+<a href="https://wa.me/251901075264" target="_blank" rel="noopener">
++251 901 075 264
+</a>
+</div>
+
+<div class="contact-item">
+<h3>Telegram</h3>
+<a href="https://t.me/novex25" target="_blank" rel="noopener">
+@novex25
+</a>
+</div>
+
+<div class="contact-item">
+<h3>TikTok</h3>
+<a href="https://www.tiktok.com/@novex2529" target="_blank" rel="noopener">
+@novex2529
+</a>
+</div>
+
+</div>
+</div>
 </section>
+
+<!-- PRIVACY POLICY -->
+
+<section class="legal" id="privacy">
+<div class="container legal-content">
+
+<div class="section-title">
+<h2>Privacy Policy</h2>
+<p>Last updated: December 2026</p>
+</div>
+
+<h3>Information We Receive</h3>
+<p>
+This website does not provide account registration or
+an online customer database. If you contact NOVEX through
+email, WhatsApp or Telegram, you choose what information
+to share with us through that service.
+</p>
+
+<h3>Website Hosting</h3>
+<p>
+This website is hosted using GitHub Pages. The hosting
+provider may process technical information such as
+connection data as part of providing its service.
+</p>
+
+<h3>Third-Party Services</h3>
+<p>
+Links on this website may direct you to external services
+such as WhatsApp, Telegram, TikTok and email providers.
+Those services operate under their own privacy policies.
+</p>
+
+<h3>Contact</h3>
+<p>
+For privacy-related questions, contact us at
+<a href="mailto:Unitysmm123@gmail.com" style="color:var(--gold);">
+Unitysmm123@gmail.com
+</a>.
+</p>
+
+</div>
+</section>
+
+<!-- TERMS -->
+
+<section class="legal" id="terms">
+<div class="container legal-content">
+
+<div class="section-title">
+<h2>Terms of Use</h2>
+</div>
+
+<h3>Website Information</h3>
+<p>
+The information on this website is provided for general
+informational and business inquiry purposes.
+</p>
+
+<h3>Project Inquiries</h3>
+<p>
+Contacting NOVEX does not automatically create a
+client agreement. Project scope, pricing, timelines
+and responsibilities should be agreed upon separately.
+</p>
+
+<h3>Intellectual Property</h3>
+<p>
+Website content and NOVEX branding should not be
+reproduced or used without appropriate permission.
+Project ownership and usage rights should be agreed
+between the relevant parties.
+</p>
+
+<h3>Updates</h3>
+<p>
+These terms may be updated as the website and
+services develop.
+</p>
+
+</div>
+</section>
+
 </main>
 
+<!-- FOOTER -->
+
 <footer>
-  <div class="container">
-    <div class="logo">NOVEX.</div>
-    <p>Building the Digital Future.</p>
-    <p>© <span id="year"></span> NOVEX Digital Solutions. All Rights Reserved.</p>
-  </div>
+<div class="container">
+
+<a href="#home" class="logo">NOVEX.</a>
+
+<p>Building the Digital Future.</p>
+
+<div class="footer-links">
+<a href="#services">Services</a>
+<a href="#work">Portfolio</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+
+<div class="footer-links">
+<a href="#privacy">Privacy Policy</a>
+<a href="#terms">Terms of Use</a>
+</div>
+
+<p>
+CEO & Founder: <strong style="color:var(--gold);">
+Kedamawi Yohanes (Dagi)
+</strong>
+</p>
+
+<p style="margin-top:15px;">
+© <span id="year"></span> NOVEX Digital Solutions.
+All Rights Reserved.
+</p>
+
+</div>
 </footer>
 
 <script>
 document.getElementById("year").textContent =
-  new Date().getFullYear();
+new Date().getFullYear();
 </script>
 
 </body>
